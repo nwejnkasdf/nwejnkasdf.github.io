@@ -304,7 +304,12 @@ cite { font-style: italic; }
     padding: 0 12px;
   }
   .brand { padding: 0 8px; }
-  .nav ul { margin: 0; }
+  .nav ul {
+    margin: 0;
+    padding-right: 32px;
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+  }
   .hero { padding: 44px 0 36px; }
 }
 
